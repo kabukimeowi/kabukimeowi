@@ -10,48 +10,48 @@
 </p>
 
 <p align="center">
-${\textsf{\color{#} Graphics credits: lavendergr , turblix , cyberapples , and twistedlies on tumblr! }}$
+${\textsf{\color{#7FFFD4} Graphics credits: lavendergr , turblix , cyberapples , and twistedlies on tumblr! }}$
 
 <p align="center">
   <img width="200" src="https://github.com/kabukimeowi/kabukimeowi/blob/f17705ca59921498c495dbcadeab98e0826ff9a5/divider_d3391e248fc6ce65f3bfc439b8652e21_3f674793_2048.png">
 </p>
 
 <p align="left">
-${\textsf{\color{#} Any pronouns! Feb 9th! }}$
+${\textsf{\color{#AFE1AF} Any pronouns! Feb 9th! }}$
   <p align="left">
-${\textsf{\color{#} My friends: Haruka, Asher, Dino, Vivi, Endere, Kai, Mizuki, Ria, Shroomy, Angel, Mochi, and Yuki! }}$
+${\textsf{\color{#5F9EA0} My friends: Haruka, Asher, Dino, Vivi, Endere, Kai, Mizuki, Ria, Shroomy, Angel, Mochi, and Yuki! }}$
     <p align="left">
-${\textsf{\color{#} I love Nagito. }}$
+${\textsf{\color{#097969} I love Nagito. }}$
 
 <p align="center">
   <img width="200" src="https://github.com/kabukimeowi/kabukimeowi/blob/f17705ca59921498c495dbcadeab98e0826ff9a5/divider_d3391e248fc6ce65f3bfc439b8652e21_3f674793_2048.png">
 </p>
 
 <p align="center">
-${\textsf{\color{#} Basic Dni }}$
+${\textsf{\color{#AFE1AF} Basic Dni }}$
   <p align="center">
-${\textsf{\color{#} Wanderer/Scara/Kabuki ships dni! Dottore ponies also dni! }}$
+${\textsf{\color{#5F9EA0} Wanderer/Scara/Kabuki ships dni! Dottore ponies also dni! }}$
     <p align="center">
-${\textsf{\color{#} Nagito haters, Tcoaall, Snowflakes (if youre really really sensitive)}}$
+${\textsf{\color{#097969} Nagito haters, Tcoaall, Snowflakes (if youre really really sensitive)}}$
       <p align="center">
-${\textsf{\color{#} Proshippers / Darkshippers, dni! As well as Toxic fandoms! }}$
+${\textsf{\color{#AFE1AF} Proshippers / Darkshippers, dni! As well as Toxic fandoms! }}$
 
 <p align="center">
   <img width="200" src="https://github.com/kabukimeowi/kabukimeowi/blob/f17705ca59921498c495dbcadeab98e0826ff9a5/divider_d3391e248fc6ce65f3bfc439b8652e21_3f674793_2048.png">
 </p>
 
 <p align="right">
-${\textsf{\color{#} I tend to get sad when the playful insults feel real. Please iwc! }}$
+${\textsf{\color{#5F9EA0} I tend to get sad when the playful insults feel real. Please iwc! }}$
   <p align="right">
-${\textsf{\color{#} Don't use trauma as a joke with me, thats not okay. }}$
+${\textsf{\color{#097969} Don't use trauma as a joke with me, thats not okay. }}$
     <p align="right">
-${\textsf{\color{#} I may not be able to provide the best comfort, but I'll try! }}$
+${\textsf{\color{#AFE1AF} I may not be able to provide the best comfort, but I'll try! }}$
       <p align="right">
-${\textsf{\color{#} I apologize in advance if I make you uncomf with my joking style! }}$
+${\textsf{\color{#5F9EA0} I apologize in advance if I make you uncomf with my joking style! }}$
         <p align="right">
-${\textsf{\color{#} I'll apologize and try to make it up to you! }}$
+${\textsf{\color{#097969} I'll apologize and try to make it up to you! }}$
           <p align="right">
-${\textsf{\color{#} Other than that you're free to int! }}$
+${\textsf{\color{#AFE1AF} Other than that you're free to int! }}$
 
 <p align="center">
 <img width="200" alt="image" src="https://github.com/kabukimeowi/kabukimeowi/blob/f17705ca59921498c495dbcadeab98e0826ff9a5/YAYYYNAGITO_5d181465645a009bc50151149df6c400_e6fc03e9_500.webp"/>
