@@ -17,21 +17,41 @@ ${\textsf{\color{#} Graphics credits: lavendergr , turblix , cyberapples , and t
 </p>
 
 <p align="left">
-${\textsf{\color{#} text wip }}$
+${\textsf{\color{#} Any pronouns! Feb 9th! }}$
+  <p align="left">
+${\textsf{\color{#} My friends: Haruka, Asher, Dino, Vivi, Endere, Kai, Mizuki, Ria, Shroomy, Angel, Mochi, and Yuki! }}$
+    <p align="left">
+${\textsf{\color{#} I love Nagito. }}$
 
 <p align="center">
   <img width="200" src="https://github.com/kabukimeowi/kabukimeowi/blob/f17705ca59921498c495dbcadeab98e0826ff9a5/divider_d3391e248fc6ce65f3bfc439b8652e21_3f674793_2048.png">
 </p>
 
 <p align="center">
-${\textsf{\color{#} text wip }}$
+${\textsf{\color{#} Basic Dni }}$
+  <p align="center">
+${\textsf{\color{#} Wanderer/Scara/Kabuki ships dni! Dottore ponies also dni! }}$
+    <p align="center">
+${\textsf{\color{#} Nagito haters, Tcoaall, Snowflakes (if youre really really sensitive)}}$
+      <p align="center">
+${\textsf{\color{#} Proshippers / Darkshippers, dni! As well as Toxic fandoms! }}$
 
 <p align="center">
   <img width="200" src="https://github.com/kabukimeowi/kabukimeowi/blob/f17705ca59921498c495dbcadeab98e0826ff9a5/divider_d3391e248fc6ce65f3bfc439b8652e21_3f674793_2048.png">
 </p>
 
 <p align="right">
-${\textsf{\color{#} text wip }}$
+${\textsf{\color{#} I tend to get sad when the playful insults feel real. Please iwc! }}$
+  <p align="right">
+${\textsf{\color{#} Don't use trauma as a joke with me, thats not okay. }}$
+    <p align="right">
+${\textsf{\color{#} I may not be able to provide the best comfort, but I'll try! }}$
+      <p align="right">
+${\textsf{\color{#} I apologize in advance if I make you uncomf with my joking style! }}$
+        <p align="right">
+${\textsf{\color{#} I'll apologize and try to make it up to you! }}$
+          <p align="right">
+${\textsf{\color{#} Other than that you're free to int! }}$
 
 <p align="center">
 <img width="200" alt="image" src="https://github.com/kabukimeowi/kabukimeowi/blob/f17705ca59921498c495dbcadeab98e0826ff9a5/YAYYYNAGITO_5d181465645a009bc50151149df6c400_e6fc03e9_500.webp"/>
