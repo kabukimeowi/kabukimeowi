@@ -28,9 +28,9 @@ ${\textsf{\color{#097969} I love Nagito. }}$
 </p>
 
 <p align="center">
-${\textsf{\color{#AFE1AF} Basic Dni }}$
+${\textsf{\color{#AFE1AF} Basic Dni criteria }}$
   <p align="center">
-${\textsf{\color{#5F9EA0} Wanderer/Scara/Kabuki ships dni! Dottore ponies also dni! }}$
+${\textsf{\color{#5F9EA0} Wanderer/Scara/Kabuki ships dni! Dottore ponies dniuf! }}$
     <p align="center">
 ${\textsf{\color{#097969} Nagito haters, Tcoaall, Snowflakes (if youre really really sensitive)}}$
       <p align="center">
@@ -41,9 +41,9 @@ ${\textsf{\color{#AFE1AF} Proshippers / Darkshippers, dni! As well as Toxic fand
 </p>
 
 <p align="right">
-${\textsf{\color{#5F9EA0} I tend to get sad when the playful insults feel real. Please iwc! }}$
+${\textsf{\color{#5F9EA0} I’m an active person! don’t be shy to say hi or interact! }}$
   <p align="right">
-${\textsf{\color{#097969} Don't use trauma as a joke with me, thats not okay. }}$
+${\textsf{\color{#097969} Don't give into despair, thats not okay. }}$
     <p align="right">
 ${\textsf{\color{#AFE1AF} I may not be able to provide the best comfort, but I'll try! }}$
       <p align="right">
