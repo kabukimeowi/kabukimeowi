@@ -17,7 +17,7 @@ ${\textsf{\color{#7FFFD4} Graphics credits: lavendergr , turblix , cyberapples ,
 </p>
 
 <p align="left">
-${\textsf{\color{#AFE1AF} Any pronouns! Feb 9th! }}$
+${\textsf{\color{#AFE1AF} Hello! I’m Jay! Any pronouns! Feb 9th! }}$
   <p align="left">
 ${\textsf{\color{#5F9EA0} My friends: Haruka, Asher, Dino, Vivi, Endere, Kai, Mizuki, Ria, Shroomy, Angel, Mochi, and Yuki! }}$
     <p align="left">
